@@ -5,6 +5,8 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
+import programada.util.UtilFecha;
+import programada.util.UtilFormato;
 
 /**
  * Guarda la información y las operaciones comunes de los contenedores.

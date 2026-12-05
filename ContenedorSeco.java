@@ -1,6 +1,7 @@
 package programada.model;
 import java.time.LocalDate;
-
+import programada.util.UtilFecha;
+import programada.util.UtilFormato;
 /**
  * Representa un contenedor que transporta carga general.
  */
